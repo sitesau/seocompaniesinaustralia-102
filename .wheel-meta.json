@@ -1,0 +1,18 @@
+{
+  "wheel_id": 103,
+  "structure": "umbrella",
+  "slug": "seocompaniesinaustralia-102",
+  "project": "technical-seo-audit-australia-costs-s-102",
+  "parent_t1_ref": "seocompaniesinaustralia-002",
+  "node_role": "feeder",
+  "money_target": "seocompaniesinaustralia.com.au",
+  "primary_kw": "technical seo audit australia costs",
+  "intended_url": "https://technical-seo-audit-australia-costs-s-102.s3.ap-southeast-2.amazonaws.com/index.html",
+  "links": [
+    {
+      "target_url": "https://technical-seo-audit-australia-s-150.vercel.app/",
+      "anchor": "technical seo audit australia",
+      "rel": "follow"
+    }
+  ]
+}
